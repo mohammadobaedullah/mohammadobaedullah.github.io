@@ -6,80 +6,133 @@
 <title>Mohammad Obaedullah</title>
 
 <style>
-body {
-  margin: 0;
-  background: #0c0c0c;
-  color: white;
-  font-family: Arial, sans-serif;
-  text-align: center;
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ background:#080808;
+ color:#eee;
+ font-family:Arial,sans-serif;
+ text-align:center;
 }
 
-header {
-  padding: 80px 20px;
-  background: linear-gradient(#242424, #0c0c0c);
+header{
+ padding:65px 20px;
+ background:linear-gradient(145deg,#080808,#1c180d,#080808);
+ border-bottom:1px solid #b99a46;
 }
 
-h1 {
-  color: #d4af37;
-  font-size: 40px;
-  letter-spacing: 2px;
+.profile{
+ width:110px;
+ height:110px;
+ margin:auto;
+ border:2px solid #d4af37;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ font-size:42px;
+ color:#d4af37;
 }
 
-.subtitle {
-  color: #aaa;
-  font-size: 18px;
+h1{
+ color:#d4af37;
+ font-size:32px;
+ margin-bottom:10px;
 }
 
-section {
-  padding: 35px 20px;
+h2{color:#d4af37}
+
+section{
+ max-width:650px;
+ margin:22px auto;
+ padding:30px 22px;
+ background:#141414;
+ border:1px solid #393020;
+ border-radius:18px;
 }
 
-.card {
-  max-width: 600px;
-  margin: 20px auto;
-  padding: 30px;
-  background: #171717;
-  border: 1px solid #d4af37;
-  border-radius: 18px;
+p{line-height:1.8}
+
+.quote{
+ color:#e5c66b;
+ font-size:21px;
 }
 
-h2 {
-  color: #d4af37;
+nav{
+ padding:15px;
+ display:flex;
+ justify-content:center;
+ gap:20px;
+ flex-wrap:wrap;
 }
 
-p {
-  line-height: 1.8;
+nav a{
+ color:#d4af37;
+ text-decoration:none;
 }
 
-footer {
-  padding: 25px;
-  color: #777;
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:10px;
+}
+
+.gallery div{
+ height:90px;
+ background:#202020;
+ border:1px solid #66552b;
+ border-radius:10px;
+}
+
+footer{
+ color:#888;
+ padding:25px;
+ font-size:13px;
 }
 </style>
 </head>
 
 <body>
 
-<header>
-  <h1>Mohammad Obaedullah</h1>
-  <p class="subtitle">Welcome to my personal website</p>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#quotes">Quotes</a>
+<a href="#gallery">Gallery</a>
+</nav>
+
+<header id="home">
+<div class="profile">M</div>
+<h1>Mohammad Obaedullah</h1>
+<p>Welcome to my personal world</p>
 </header>
 
-<section>
-  <div class="card">
-    <h2>আমার সম্পর্কে</h2>
-    <p>আমার ব্যক্তিগত ওয়েবসাইটে আপনাকে স্বাগতম।</p>
-  </div>
+<section id="about">
+<h2>আমার সম্পর্কে</h2>
+<p>আসসালামু আলাইকুম। আমার ব্যক্তিগত ওয়েবসাইটে আপনাকে স্বাগতম। এখানে আমার চিন্তাভাবনা ও জীবনের কিছু সুন্দর মুহূর্ত তুলে ধরব।</p>
+</section>
 
-  <div class="card">
-    <h2>আমার ভাবনা</h2>
-    <p>সব হারিয়েও যদি তুমি আল্লাহকে পাও,
-    তাহলে তুমি কিছুই হারাওনি।</p>
-  </div>
+<section id="quotes">
+<h2>আমার প্রিয় উক্তি</h2>
+<p class="quote">❝ সব হারিয়েও যদি তুমি আল্লাহকে পাও, তাহলে তুমি কিছুই হারাওনি। ❞</p>
+</section>
+
+<section id="gallery">
+<h2>ফটো গ্যালারি</h2>
+<div class="gallery">
+<div></div><div></div><div></div>
+</div>
+<p>শীঘ্রই ছবি যুক্ত করা হবে।</p>
+</section>
+
+<section>
+<h2>সোশ্যাল মিডিয়া</h2>
+<p>শীঘ্রই আমার সোশ্যাল মিডিয়া লিংক যুক্ত করা হবে।</p>
 </section>
 
 <footer>
-  © 2026 Mohammad Obaedullah
+© 2026 Mohammad Obaedullah<br>
+All Rights Reserved
 </footer>
 
 </body>
