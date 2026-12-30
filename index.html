@@ -2,72 +2,122 @@
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
 <title>Mohammad Obaedullah</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Serif+Bengali:wght@400;700&display=swap" rel="stylesheet">
+
 <style>
-*{box-sizing:border-box}
+
+*{
+ box-sizing:border-box;
+}
 
 body{
  margin:0;
  background:#080808;
- color:#eee;
+ color:#eeeeee;
  font-family:Arial,sans-serif;
  text-align:center;
 }
 
-header{
- padding:65px 20px;
- background:linear-gradient(145deg,#080808,#1c180d,#080808);
- border-bottom:1px solid #b99a46;
-}
-
-.profile{
- width:130px;
- height:130px;
- margin:auto;
- border:3px solid #d4af37;
- border-radius:50%;
- object-fit:cover;
- display:block;
- box-shadow:0 0 20px #d4af3755;
-} 
-
-h1{
- color:#d4af37;
- font-size:32px;
- margin-bottom:10px;
-}
-
-h2{color:#d4af37}
-
-section{
- max-width:650px;
- margin:22px auto;
- padding:30px 22px;
- background:#141414;
- border:1px solid #393020;
- border-radius:18px;
-}
-
-p{line-height:1.8}
-
-.quote{
- color:#e5c66b;
- font-size:21px;
+html{
+ scroll-behavior:smooth;
 }
 
 nav{
- padding:15px;
+ position:sticky;
+ top:0;
+ background:#0c0c0c;
+ padding:15px 8px;
  display:flex;
  justify-content:center;
- gap:20px;
- flex-wrap:wrap;
+ gap:18px;
+ z-index:10;
+ border-bottom:1px solid #3e3219;
 }
 
 nav a{
  color:#d4af37;
  text-decoration:none;
+ font-size:13px;
+}
+
+header{
+ padding:60px 20px;
+ background:
+ radial-gradient(circle,#30250d 0%,#101010 50%,#080808 85%);
+}
+
+.profile{
+ width:145px;
+ height:145px;
+ margin:auto;
+ border:3px solid #d4af37;
+ border-radius:50%;
+ object-fit:cover;
+ display:block;
+ box-shadow:0 0 25px #d4af3755;
+}
+
+.name{
+ font-family:'Cinzel',Georgia,serif;
+ font-size:clamp(28px,7vw,48px);
+ font-weight:700;
+ margin:25px 0 10px;
+ letter-spacing:2px;
+ background:linear-gradient(
+ 90deg,#98742a,#fff0a8,#d4af37,#98742a);
+ color:#d4af37;
+ background-clip:text;
+ -webkit-background-clip:text;
+ -webkit-text-fill-color:transparent;
+}
+
+.bangla-name{
+ color:#e6c568;
+ font-family:'Noto Serif Bengali',serif;
+ font-size:23px;
+}
+
+.tagline{
+ color:#aaa;
+ letter-spacing:3px;
+ font-size:12px;
+}
+
+.ornament{
+ color:#d4af37;
+ font-size:22px;
+ margin:18px;
+}
+
+section{
+ width:90%;
+ max-width:750px;
+ margin:25px auto;
+ padding:30px 20px;
+ background:linear-gradient(145deg,#191919,#101010);
+ border:1px solid #443719;
+ border-radius:18px;
+ box-shadow:0 8px 25px #000;
+}
+
+h2{
+ color:#d4af37;
+ font-family:'Noto Serif Bengali',serif;
+}
+
+p{
+ line-height:1.9;
+}
+
+.quote{
+ font-family:'Noto Serif Bengali',serif;
+ font-size:21px;
+ color:#f1d68b;
 }
 
 .gallery{
@@ -76,18 +126,78 @@ nav a{
  gap:10px;
 }
 
-.gallery div{
- height:90px;
- background:#202020;
- border:1px solid #66552b;
+.gallery img{
+ width:100%;
+ height:150px;
+ object-fit:cover;
+ border:1px solid #80662d;
+ border-radius:10px;
+ cursor:pointer;
+ transition:0.3s;
+}
+
+.gallery img:hover{
+ transform:scale(1.05);
+}
+
+.socials{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:12px;
+}
+
+.btn{
+ display:inline-block;
+ padding:13px 20px;
+ border:1px solid #d4af37;
+ border-radius:30px;
+ color:#e5c66b;
+ text-decoration:none;
+ transition:0.3s;
+ font-size:14px;
+}
+
+.btn:hover{
+ background:#d4af37;
+ color:#000;
+}
+
+.phone{
+ color:#f0d581;
+ font-size:18px;
+ text-decoration:none;
+}
+
+#viewer{
+ display:none;
+ position:fixed;
+ inset:0;
+ background:#000e;
+ z-index:100;
+ align-items:center;
+ justify-content:center;
+ cursor:pointer;
+}
+
+#viewer img{
+ max-width:92%;
+ max-height:85%;
+ border:2px solid #d4af37;
  border-radius:10px;
 }
 
 footer{
- color:#888;
- padding:25px;
- font-size:13px;
+ padding:35px 15px;
+ color:#777;
+ font-size:12px;
 }
+
+@media(max-width:500px){
+ .gallery img{height:100px}
+ nav{gap:12px}
+}
+
 </style>
 </head>
 
@@ -98,41 +208,156 @@ footer{
 <a href="#about">About</a>
 <a href="#quotes">Quotes</a>
 <a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
 </nav>
 
 <header id="home">
-<<img src="m.jpg"class="profile" alt="My Photo">
-<h1>Mohammad Obaedullah</h1>
-<p>Welcome to my personal world</p>
+
+<img src="m.jpg"
+class="profile"
+alt="Mohammad Obaedullah">
+
+<div class="ornament">✦ ━━━━━ ✦</div>
+
+<h1 class="name">Mohammad<br>Obaedullah</h1>
+
+<div class="bangla-name">
+মোহাম্মাদ ওবায়দুল্লাহ
+</div>
+
+<p class="tagline">
+WELCOME TO MY PERSONAL WORLD
+</p>
+
+<div class="ornament">✦ ━━━━━ ✦</div>
+
 </header>
 
 <section id="about">
+
 <h2>আমার সম্পর্কে</h2>
-<p>আসসালামু আলাইকুম। আমার ব্যক্তিগত ওয়েবসাইটে আপনাকে স্বাগতম। এখানে আমার চিন্তাভাবনা ও জীবনের কিছু সুন্দর মুহূর্ত তুলে ধরব।</p>
+
+<p>
+আসসালামু আলাইকুম। আমার ব্যক্তিগত
+ওয়েবসাইটে আপনাকে স্বাগতম।
+জীবনের অনুভূতি, চিন্তাভাবনা,
+প্রিয় মুহূর্ত এবং সুন্দর স্মৃতিগুলো
+এখানে তুলে ধরার চেষ্টা করব।
+</p>
+
 </section>
 
 <section id="quotes">
+
 <h2>আমার প্রিয় উক্তি</h2>
-<p class="quote">❝ সব হারিয়েও যদি তুমি আল্লাহকে পাও, তাহলে তুমি কিছুই হারাওনি। ❞</p>
+
+<div class="ornament">❝</div>
+
+<p class="quote">
+সব হারিয়েও যদি তুমি আল্লাহকে পাও,
+তাহলে তুমি কিছুই হারাওনি।
+</p>
+
+<div class="ornament">❞</div>
+
+<p class="quote">
+হে আল্লাহ, আমি ক্ষমা চাই সেই সব
+ভুলের জন্য, যেসব ভুল আমি হারাম
+জেনেও করেছিলাম।
+</p>
+
 </section>
 
 <section id="gallery">
-<h2>ফটো গ্যালারি</h2>
+
+<h2>আমার ফটো গ্যালারি</h2>
+
 <div class="gallery">
-<div></div><div></div><div></div>
+
+<img src="1.jpeg" alt="Photo 1"
+onclick="showPhoto(this.src)">
+
+<img src="2.jpeg" alt="Photo 2"
+onclick="showPhoto(this.src)">
+
+<img src="3.jpeg" alt="Photo 3"
+onclick="showPhoto(this.src)">
+
+<img src="4.jpeg" alt="Photo 4"
+onclick="showPhoto(this.src)">
+
+<img src="5.jpeg" alt="Photo 5"
+onclick="showPhoto(this.src)">
+
+<img src="6.jpeg" alt="Photo 6"
+onclick="showPhoto(this.src)">
+
 </div>
-<p>শীঘ্রই ছবি যুক্ত করা হবে।</p>
+
 </section>
 
-<section>
-<h2>সোশ্যাল মিডিয়া</h2>
-<p>শীঘ্রই আমার সোশ্যাল মিডিয়া লিংক যুক্ত করা হবে।</p>
+<section id="contact">
+
+<h2>আমার সঙ্গে যুক্ত থাকুন</h2>
+
+<div class="socials">
+
+<a class="btn"
+href="https://www.facebook.com/share/1Fh9C321mS/"
+target="_blank" rel="noopener">
+Facebook
+</a>
+
+<a class="btn"
+href="https://www.instagram.com/muhammad_obaidullah_10/"
+target="_blank" rel="noopener">
+Instagram
+</a>
+
+<a class="btn"
+href="https://www.threads.com/@muhammad_obaidullah_10"
+target="_blank" rel="noopener">
+Threads
+</a>
+
+</div>
+
+<h2>যোগাযোগ</h2>
+
+<a class="phone" href="tel:+08801710231579">
+📞 +08801710231579
+</a>
+
 </section>
+
+<div id="viewer" onclick="closePhoto()">
+<img id="largePhoto" alt="Gallery photo">
+</div>
 
 <footer>
-© 2026 Mohammad Obaedullah<br>
+
+<div class="ornament">✦</div>
+
+© 2026 Mohammad Obaedullah
+
+<br>
+
 All Rights Reserved
+
 </footer>
+
+<script>
+
+function showPhoto(src){
+ document.getElementById("largePhoto").src=src;
+ document.getElementById("viewer").style.display="flex";
+}
+
+function closePhoto(){
+ document.getElementById("viewer").style.display="none";
+}
+
+</script>
 
 </body>
 </html>
